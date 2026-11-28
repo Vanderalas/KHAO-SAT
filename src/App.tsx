@@ -7,13 +7,16 @@ import {
   ListFilter,
   Menu,
   PieChart,
+  TrendingUp,
   X,
 } from 'lucide-react';
+import { EfficacyView } from './components/EfficacyView';
 import { LikertView } from './components/LikertView';
 import { OverviewView } from './components/OverviewView';
 import { RecordsView } from './components/RecordsView';
 import { ThemesView } from './components/ThemesView';
-import { ActiveTab, SurveyRecord } from './types/survey';
+import { ActiveTab, EfficacyRecord, SurveyRecord } from './types/survey';
+import { exportEfficacyToCsv, parseEfficacyCsvText } from './utils/efficacyAnalytics';
 import {
   computeCohortSummary,
   exportRecordsToCsv,
@@ -27,15 +30,22 @@ const DEFAULT_CSV_SOURCES = [
   { url: '/assets/aistudio/phu_huynh_f8a1ba14.csv', name: 'phu_huynh_f8a1ba14.csv' },
 ];
 
+const EFFICACY_CSV_SOURCE = {
+  url: '/assets/aistudio/so_lieu_khao_sat_21_ngay_fde78bc6.csv',
+  name: 'so_lieu_khao_sat_21_ngay_fde78bc6.csv',
+};
+
 const NAV_ITEMS: { id: ActiveTab; label: string; icon: React.ComponentType<{ className?: string }> }[] = [
   { id: 'overview', label: 'Tổng quan & Kiểm định', icon: PieChart },
   { id: 'likert', label: 'Thang đo Likert (C1–C10)', icon: BarChart3 },
   { id: 'themes', label: 'Phân tích 4 Chuyên mục', icon: Layers },
   { id: 'records', label: 'Dữ liệu gốc & Tra cứu', icon: ListFilter },
+  { id: 'efficacy', label: 'Hiệu quả giải pháp (21 ngày)', icon: TrendingUp },
 ];
 
 export default function App() {
   const [records, setRecords] = useState<SurveyRecord[]>([]);
+  const [efficacyRecords, setEfficacyRecords] = useState<EfficacyRecord[]>([]);
   const [loadedFiles, setLoadedFiles] = useState<{ name: string; count: number }[]>([]);
   const [loading, setLoading] = useState<boolean>(true);
   const [error, setError] = useState<string | null>(null);
@@ -51,20 +61,35 @@ export default function App() {
     setLoading(true);
     setError(null);
     try {
-      const results = await Promise.all(
-        DEFAULT_CSV_SOURCES.map(async (src) => {
-          const res = await fetch(src.url);
-          if (!res.ok) {
-            throw new Error(`Không thể tải tệp ${src.name} (HTTP ${res.status})`);
-          }
-          const text = await res.text();
-          const parsed = parseCsvText(text, src.name);
-          return { name: src.name, records: parsed };
-        })
-      );
+      const [baselineResults, efficacyRes] = await Promise.all([
+        Promise.all(
+          DEFAULT_CSV_SOURCES.map(async (src) => {
+            const res = await fetch(src.url);
+            if (!res.ok) {
+              throw new Error(`Không thể tải tệp ${src.name} (HTTP ${res.status})`);
+            }
+            const text = await res.text();
+            const parsed = parseCsvText(text, src.name);
+            return { name: src.name, records: parsed };
+          })
+        ),
+        fetch(EFFICACY_CSV_SOURCE.url),
+      ]);
 
-      setRecords(results.flatMap((r) => r.records));
-      setLoadedFiles(results.map((r) => ({ name: r.name, count: r.records.length })));
+      if (!efficacyRes.ok) {
+        throw new Error(
+          `Không thể tải tệp ${EFFICACY_CSV_SOURCE.name} (HTTP ${efficacyRes.status})`
+        );
+      }
+      const efficacyText = await efficacyRes.text();
+      const parsedEfficacy = parseEfficacyCsvText(efficacyText);
+
+      setRecords(baselineResults.flatMap((r) => r.records));
+      setEfficacyRecords(parsedEfficacy);
+      setLoadedFiles([
+        ...baselineResults.map((r) => ({ name: r.name, count: r.records.length })),
+        { name: EFFICACY_CSV_SOURCE.name, count: parsedEfficacy.length },
+      ]);
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Lỗi tải dữ liệu khảo sát.');
     } finally {
@@ -273,12 +298,22 @@ export default function App() {
           <div className="flex items-center gap-2.5 shrink-0">
             <button
               type="button"
-              onClick={() => exportRecordsToCsv(validRecords, 'du_lieu_khao_sat_hop_le.csv')}
-              disabled={validRecords.length === 0}
+              onClick={() => {
+                if (activeTab === 'efficacy') {
+                  exportEfficacyToCsv(efficacyRecords, 'du_lieu_hieu_qua_21_ngay.csv');
+                } else {
+                  exportRecordsToCsv(validRecords, 'du_lieu_khao_sat_hop_le.csv');
+                }
+              }}
+              disabled={
+                activeTab === 'efficacy' ? efficacyRecords.length === 0 : validRecords.length === 0
+              }
               className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-white bg-slate-900 rounded-md hover:bg-slate-800 disabled:opacity-50 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
             >
               <Download className="w-3.5 h-3.5" />
-              <span className="hidden sm:inline">Xuất dữ liệu hợp lệ</span>
+              <span className="hidden sm:inline">
+                {activeTab === 'efficacy' ? 'Xuất dữ liệu 21 ngày' : 'Xuất dữ liệu hợp lệ'}
+              </span>
               <span className="sm:hidden">Xuất CSV</span>
             </button>
           </div>
@@ -344,6 +379,8 @@ export default function App() {
                   initialSearch={recordsInitSearch}
                 />
               )}
+
+              {activeTab === 'efficacy' && <EfficacyView records={efficacyRecords} />}
             </>
           )}
         </main>

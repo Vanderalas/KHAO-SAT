@@ -71,4 +71,52 @@ export interface CohortSummary {
   questionStats: QuestionStats[];
 }
 
-export type ActiveTab = 'overview' | 'likert' | 'themes' | 'records';
+export type ActiveTab = 'overview' | 'likert' | 'themes' | 'records' | 'efficacy';
+
+export interface EfficacyRecord {
+  id: string; // Ma_phieu
+  group: string; // Nhom_doi_tuong
+  subGroup: string; // Phan_nhom
+  indicator: string; // Chi_so_danh_gia
+  preScore: number; // Diem_Truoc_Likert
+  prePass: boolean; // Dat_Truoc_0_1 === 1
+  postScore: number; // Diem_Sau_Likert
+  postPass: boolean; // Dat_Sau_0_1 === 1
+  delta: number; // Chenh_lech_diem
+}
+
+export interface EfficacySummaryRow {
+  key: string;
+  group: string;
+  label: string;
+  count: number;
+  participantCount: number;
+  preMean: number;
+  preSD: number;
+  postMean: number;
+  postSD: number;
+  meanDelta: number;
+  prePassCount: number;
+  prePassRate: number;
+  postPassCount: number;
+  postPassRate: number;
+  passRateGain: number;
+  improvedCount: number;
+  unchangedCount: number;
+  declinedCount: number;
+  cohenD: number;
+}
+
+export interface EfficacyDeltaBucket {
+  delta: number;
+  count: number;
+  pct: number;
+}
+
+export interface EfficacyTransitionStats {
+  newlyPassed: number; // 0 -> 1
+  retainedPass: number; // 1 -> 1
+  remainedUnpassed: number; // 0 -> 0
+  droppedPass: number; // 1 -> 0
+}
+

@@ -1,0 +1,741 @@
+﻿Ma_phieu,Nhom_doi_tuong,Phan_nhom,Chi_so_danh_gia,Diem_Truoc_Likert,Dat_Truoc_0_1,Diem_Sau_Likert,Dat_Sau_0_1,Chenh_lech_diem
+HS-001,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",2,0,5,1,3
+HS-002,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",2,0,5,1,3
+HS-003,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",3,0,5,1,2
+HS-004,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",3,0,5,1,2
+HS-005,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",4,1,5,1,1
+HS-006,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",1,0,3,0,2
+HS-007,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",5,1,5,1,0
+HS-008,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",4,1,5,1,1
+HS-009,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",3,0,4,1,1
+HS-010,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",5,1,5,1,0
+HS-011,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-012,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",1,0,4,1,3
+HS-013,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-014,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",3,0,2,0,-1
+HS-015,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",5,1,5,1,0
+HS-016,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-017,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-018,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",1,0,4,1,3
+HS-019,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",2,0,5,1,3
+HS-020,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",2,0,2,0,0
+HS-021,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",3,0,2,0,-1
+HS-022,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",3,0,3,0,0
+HS-023,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-024,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",3,0,2,0,-1
+HS-025,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",5,1,4,1,-1
+HS-026,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",5,1,5,1,0
+HS-027,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",3,0,5,1,2
+HS-028,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",1,0,2,0,1
+HS-029,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",5,1,2,0,-3
+HS-030,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-031,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",2,0,4,1,2
+HS-032,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",4,1,5,1,1
+HS-033,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",3,0,5,1,2
+HS-034,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",3,0,5,1,2
+HS-035,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",5,1,5,1,0
+HS-036,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",2,0,3,0,1
+HS-037,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",2,0,3,0,1
+HS-038,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",3,0,5,1,2
+HS-039,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-040,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",2,0,4,1,2
+HS-041,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-042,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-043,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",3,0,1,0,-2
+HS-044,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-045,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",3,0,4,1,1
+HS-046,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",4,1,5,1,1
+HS-047,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",3,0,4,1,1
+HS-048,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",4,1,2,0,-2
+HS-049,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",2,0,4,1,2
+HS-050,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",5,1,5,1,0
+HS-051,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",3,0,4,1,1
+HS-052,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",5,1,5,1,0
+HS-053,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",3,0,5,1,2
+HS-054,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",2,0,4,1,2
+HS-055,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",1,0,1,0,0
+HS-056,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",1,0,4,1,3
+HS-057,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",3,0,5,1,2
+HS-058,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",4,1,5,1,1
+HS-059,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-060,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",2,0,5,1,3
+HS-061,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",4,1,5,1,1
+HS-062,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",5,1,5,1,0
+HS-063,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",5,1,5,1,0
+HS-064,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-065,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",2,0,3,0,1
+HS-066,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",2,0,5,1,3
+HS-067,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",3,0,5,1,2
+HS-068,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",3,0,3,0,0
+HS-069,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-070,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-071,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",2,0,3,0,1
+HS-072,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",2,0,4,1,2
+HS-073,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",5,1,5,1,0
+HS-074,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-075,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",5,1,5,1,0
+HS-076,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",2,0,4,1,2
+HS-077,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",5,1,5,1,0
+HS-078,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",3,0,4,1,1
+HS-079,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",2,0,4,1,2
+HS-080,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",1,0,4,1,3
+HS-081,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",2,0,4,1,2
+HS-082,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",1,0,4,1,3
+HS-083,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-084,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-085,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",2,0,4,1,2
+HS-086,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",2,0,3,0,1
+HS-087,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",3,0,5,1,2
+HS-088,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",3,0,3,0,0
+HS-089,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-090,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",5,1,5,1,0
+HS-091,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",3,0,4,1,1
+HS-092,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",3,0,5,1,2
+HS-093,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",2,0,5,1,3
+HS-094,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",3,0,4,1,1
+HS-095,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",2,0,5,1,3
+HS-096,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",3,0,3,0,0
+HS-097,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",3,0,4,1,1
+HS-098,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",5,1,5,1,0
+HS-099,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",4,1,5,1,1
+HS-100,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",4,1,5,1,1
+HS-101,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",2,0,3,0,1
+HS-102,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",3,0,4,1,1
+HS-103,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",3,0,4,1,1
+HS-104,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",5,1,5,1,0
+HS-105,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",4,1,5,1,1
+HS-106,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",3,0,2,0,-1
+HS-107,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",1,0,3,0,2
+HS-108,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",3,0,5,1,2
+HS-109,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",2,0,2,0,0
+HS-110,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",4,1,4,1,0
+HS-111,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",2,0,4,1,2
+HS-112,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",2,0,5,1,3
+HS-113,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",4,1,5,1,1
+HS-114,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",1,0,5,1,4
+HS-115,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",5,1,5,1,0
+HS-116,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",3,0,3,0,0
+HS-117,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",3,0,5,1,2
+HS-118,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",5,1,5,1,0
+HS-119,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",5,1,5,1,0
+HS-120,"Học sinh","Lớp 9A","Nhận diện tâm lý và hành vi né tránh",3,0,4,1,1
+HS-121,"Học sinh","Lớp 6A","Nhận diện tâm lý và hành vi né tránh",4,1,2,0,-2
+HS-122,"Học sinh","Lớp 7A","Nhận diện tâm lý và hành vi né tránh",1,0,4,1,3
+HS-123,"Học sinh","Lớp 7B","Nhận diện tâm lý và hành vi né tránh",4,1,5,1,1
+HS-124,"Học sinh","Lớp 8A","Nhận diện tâm lý và hành vi né tránh",2,0,3,0,1
+HS-125,"Học sinh","Lớp 8B","Nhận diện tâm lý và hành vi né tránh",3,0,3,0,0
+HS-001,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",1,0,2,0,1
+HS-002,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",1,0,4,1,3
+HS-003,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",4,1,5,1,1
+HS-004,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",4,1,5,1,1
+HS-005,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",3,0,4,1,1
+HS-006,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",4,1,5,1,1
+HS-007,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",2,0,3,0,1
+HS-008,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",2,0,3,0,1
+HS-009,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",2,0,3,0,1
+HS-010,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",2,0,4,1,2
+HS-011,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",3,0,4,1,1
+HS-012,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",5,1,4,1,-1
+HS-013,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",3,0,4,1,1
+HS-014,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-015,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",3,0,4,1,1
+HS-016,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",2,0,1,0,-1
+HS-017,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",5,1,5,1,0
+HS-018,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",3,0,4,1,1
+HS-019,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-020,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",2,0,3,0,1
+HS-021,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",2,0,2,0,0
+HS-022,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",2,0,2,0,0
+HS-023,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",1,0,2,0,1
+HS-024,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",5,1,5,1,0
+HS-025,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",4,1,5,1,1
+HS-026,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",5,1,5,1,0
+HS-027,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-028,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",1,0,4,1,3
+HS-029,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",4,1,5,1,1
+HS-030,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",4,1,5,1,1
+HS-031,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-032,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",2,0,1,0,-1
+HS-033,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",3,0,4,1,1
+HS-034,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",4,1,5,1,1
+HS-035,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",5,1,4,1,-1
+HS-036,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",2,0,3,0,1
+HS-037,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",3,0,3,0,0
+HS-038,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-039,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",3,0,5,1,2
+HS-040,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",4,1,2,0,-2
+HS-041,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",3,0,3,0,0
+HS-042,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",3,0,3,0,0
+HS-043,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-044,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",2,0,5,1,3
+HS-045,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",2,0,3,0,1
+HS-046,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",2,0,3,0,1
+HS-047,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-048,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-049,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",4,1,5,1,1
+HS-050,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",3,0,4,1,1
+HS-051,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",2,0,3,0,1
+HS-052,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-053,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",3,0,5,1,2
+HS-054,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",3,0,5,1,2
+HS-055,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",3,0,4,1,1
+HS-056,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",2,0,4,1,2
+HS-057,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",1,0,4,1,3
+HS-058,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",3,0,4,1,1
+HS-059,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",3,0,4,1,1
+HS-060,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",2,0,4,1,2
+HS-061,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",1,0,4,1,3
+HS-062,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",3,0,2,0,-1
+HS-063,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",2,0,3,0,1
+HS-064,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",2,0,4,1,2
+HS-065,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",2,0,3,0,1
+HS-066,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",3,0,3,0,0
+HS-067,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",1,0,5,1,4
+HS-068,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-069,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",3,0,3,0,0
+HS-070,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",2,0,1,0,-1
+HS-071,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",1,0,3,0,2
+HS-072,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",2,0,3,0,1
+HS-073,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-074,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",3,0,5,1,2
+HS-075,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",1,0,5,1,4
+HS-076,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",2,0,5,1,3
+HS-077,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",2,0,5,1,3
+HS-078,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",3,0,5,1,2
+HS-079,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",4,1,5,1,1
+HS-080,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",2,0,5,1,3
+HS-081,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",4,1,5,1,1
+HS-082,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-083,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",4,1,5,1,1
+HS-084,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",5,1,5,1,0
+HS-085,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",2,0,4,1,2
+HS-086,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-087,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-088,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",1,0,5,1,4
+HS-089,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",3,0,1,0,-2
+HS-090,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",3,0,2,0,-1
+HS-091,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",2,0,4,1,2
+HS-092,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",1,0,4,1,3
+HS-093,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",2,0,4,1,2
+HS-094,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",3,0,2,0,-1
+HS-095,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-096,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",5,1,5,1,0
+HS-097,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-098,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",3,0,5,1,2
+HS-099,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",3,0,3,0,0
+HS-100,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",2,0,2,0,0
+HS-101,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",3,0,4,1,1
+HS-102,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-103,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",2,0,5,1,3
+HS-104,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",2,0,4,1,2
+HS-105,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",4,1,5,1,1
+HS-106,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",5,1,5,1,0
+HS-107,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",5,1,3,0,-2
+HS-108,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",1,0,3,0,2
+HS-109,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",3,0,4,1,1
+HS-110,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",2,0,4,1,2
+HS-111,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",4,1,3,0,-1
+HS-112,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",3,0,5,1,2
+HS-113,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",3,0,4,1,1
+HS-114,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",3,0,5,1,2
+HS-115,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",1,0,5,1,4
+HS-116,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",3,0,3,0,0
+HS-117,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",2,0,4,1,2
+HS-118,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",4,1,5,1,1
+HS-119,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",4,1,5,1,1
+HS-120,"Học sinh","Lớp 9A","Chủ động bắt đầu nhiệm vụ học tập",1,0,4,1,3
+HS-121,"Học sinh","Lớp 6A","Chủ động bắt đầu nhiệm vụ học tập",2,0,4,1,2
+HS-122,"Học sinh","Lớp 7A","Chủ động bắt đầu nhiệm vụ học tập",3,0,5,1,2
+HS-123,"Học sinh","Lớp 7B","Chủ động bắt đầu nhiệm vụ học tập",2,0,2,0,0
+HS-124,"Học sinh","Lớp 8A","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-125,"Học sinh","Lớp 8B","Chủ động bắt đầu nhiệm vụ học tập",4,1,4,1,0
+HS-001,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-002,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",4,1,3,0,-1
+HS-003,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",3,0,3,0,0
+HS-004,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",5,1,5,1,0
+HS-005,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",5,1,5,1,0
+HS-006,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-007,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",2,0,3,0,1
+HS-008,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",4,1,5,1,1
+HS-009,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",3,0,4,1,1
+HS-010,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-011,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",3,0,1,0,-2
+HS-012,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-013,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",4,1,5,1,1
+HS-014,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",2,0,2,0,0
+HS-015,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",1,0,2,0,1
+HS-016,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-017,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-018,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",4,1,5,1,1
+HS-019,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",4,1,5,1,1
+HS-020,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",3,0,5,1,2
+HS-021,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-022,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-023,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",5,1,5,1,0
+HS-024,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",2,0,2,0,0
+HS-025,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",4,1,5,1,1
+HS-026,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",3,0,5,1,2
+HS-027,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-028,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-029,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",2,0,2,0,0
+HS-030,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",1,0,5,1,4
+HS-031,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",3,0,4,1,1
+HS-032,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",3,0,5,1,2
+HS-033,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",5,1,5,1,0
+HS-034,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",2,0,2,0,0
+HS-035,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",2,0,3,0,1
+HS-036,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",3,0,4,1,1
+HS-037,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",2,0,3,0,1
+HS-038,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",1,0,5,1,4
+HS-039,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",3,0,4,1,1
+HS-040,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-041,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",2,0,4,1,2
+HS-042,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",2,0,4,1,2
+HS-043,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",5,1,5,1,0
+HS-044,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",1,0,3,0,2
+HS-045,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",3,0,4,1,1
+HS-046,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-047,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-048,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",1,0,5,1,4
+HS-049,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",3,0,5,1,2
+HS-050,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-051,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",4,1,5,1,1
+HS-052,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",4,1,3,0,-1
+HS-053,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-054,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",5,1,5,1,0
+HS-055,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",3,0,2,0,-1
+HS-056,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",1,0,4,1,3
+HS-057,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-058,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",2,0,4,1,2
+HS-059,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",2,0,5,1,3
+HS-060,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",2,0,5,1,3
+HS-061,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-062,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",3,0,1,0,-2
+HS-063,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",1,0,1,0,0
+HS-064,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",4,1,5,1,1
+HS-065,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",3,0,4,1,1
+HS-066,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",2,0,5,1,3
+HS-067,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",2,0,4,1,2
+HS-068,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",5,1,5,1,0
+HS-069,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",2,0,3,0,1
+HS-070,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",1,0,5,1,4
+HS-071,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-072,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",4,1,5,1,1
+HS-073,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",4,1,5,1,1
+HS-074,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",2,0,4,1,2
+HS-075,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",2,0,3,0,1
+HS-076,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-077,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",1,0,4,1,3
+HS-078,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",4,1,5,1,1
+HS-079,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",4,1,5,1,1
+HS-080,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",2,0,3,0,1
+HS-081,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",2,0,2,0,0
+HS-082,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",3,0,3,0,0
+HS-083,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",2,0,5,1,3
+HS-084,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",4,1,5,1,1
+HS-085,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",3,0,5,1,2
+HS-086,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-087,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",4,1,5,1,1
+HS-088,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",3,0,4,1,1
+HS-089,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",5,1,3,0,-2
+HS-090,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",2,0,2,0,0
+HS-091,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-092,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",2,0,4,1,2
+HS-093,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",2,0,4,1,2
+HS-094,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",2,0,4,1,2
+HS-095,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",2,0,4,1,2
+HS-096,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",4,1,5,1,1
+HS-097,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",5,1,4,1,-1
+HS-098,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",1,0,5,1,4
+HS-099,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-100,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",4,1,5,1,1
+HS-101,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-102,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",3,0,5,1,2
+HS-103,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",2,0,3,0,1
+HS-104,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",2,0,3,0,1
+HS-105,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-106,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",4,1,5,1,1
+HS-107,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",5,1,4,1,-1
+HS-108,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",3,0,3,0,0
+HS-109,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",5,1,5,1,0
+HS-110,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",2,0,3,0,1
+HS-111,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",2,0,5,1,3
+HS-112,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-113,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",3,0,4,1,1
+HS-114,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",2,0,4,1,2
+HS-115,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",3,0,5,1,2
+HS-116,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-117,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",3,0,4,1,1
+HS-118,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",5,1,5,1,0
+HS-119,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",3,0,2,0,-1
+HS-120,"Học sinh","Lớp 9A","Hoàn thành nhiệm vụ đúng hạn",5,1,5,1,0
+HS-121,"Học sinh","Lớp 6A","Hoàn thành nhiệm vụ đúng hạn",1,0,1,0,0
+HS-122,"Học sinh","Lớp 7A","Hoàn thành nhiệm vụ đúng hạn",2,0,3,0,1
+HS-123,"Học sinh","Lớp 7B","Hoàn thành nhiệm vụ đúng hạn",2,0,4,1,2
+HS-124,"Học sinh","Lớp 8A","Hoàn thành nhiệm vụ đúng hạn",4,1,4,1,0
+HS-125,"Học sinh","Lớp 8B","Hoàn thành nhiệm vụ đúng hạn",3,0,4,1,1
+HS-001,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",3,0,4,1,1
+HS-002,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",3,0,4,1,1
+HS-003,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",4,1,4,1,0
+HS-004,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",3,0,4,1,1
+HS-005,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",3,0,2,0,-1
+HS-006,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",4,1,4,1,0
+HS-007,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",2,0,4,1,2
+HS-008,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",2,0,5,1,3
+HS-009,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",2,0,5,1,3
+HS-010,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",1,0,3,0,2
+HS-011,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",4,1,4,1,0
+HS-012,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",2,0,4,1,2
+HS-013,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",1,0,5,1,4
+HS-014,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",1,0,5,1,4
+HS-015,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",3,0,3,0,0
+HS-016,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",1,0,2,0,1
+HS-017,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",2,0,3,0,1
+HS-018,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",1,0,3,0,2
+HS-019,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",3,0,3,0,0
+HS-020,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",2,0,4,1,2
+HS-021,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",4,1,5,1,1
+HS-022,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",1,0,3,0,2
+HS-023,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",1,0,2,0,1
+HS-024,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",4,1,5,1,1
+HS-025,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",4,1,4,1,0
+HS-026,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",4,1,4,1,0
+HS-027,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",2,0,5,1,3
+HS-028,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",2,0,4,1,2
+HS-029,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",4,1,5,1,1
+HS-030,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",1,0,3,0,2
+HS-031,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",2,0,3,0,1
+HS-032,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",3,0,4,1,1
+HS-033,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",3,0,3,0,0
+HS-034,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",3,0,4,1,1
+HS-035,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",5,1,5,1,0
+HS-036,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",3,0,3,0,0
+HS-037,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",5,1,5,1,0
+HS-038,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",3,0,3,0,0
+HS-039,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",3,0,1,0,-2
+HS-040,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",2,0,4,1,2
+HS-041,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",3,0,4,1,1
+HS-042,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",4,1,4,1,0
+HS-043,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",3,0,1,0,-2
+HS-044,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",2,0,3,0,1
+HS-045,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",3,0,4,1,1
+HS-046,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",5,1,5,1,0
+HS-047,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",1,0,3,0,2
+HS-048,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",2,0,4,1,2
+HS-049,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",5,1,4,1,-1
+HS-050,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",5,1,5,1,0
+HS-051,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",5,1,5,1,0
+HS-052,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",3,0,3,0,0
+HS-053,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",2,0,4,1,2
+HS-054,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",1,0,3,0,2
+HS-055,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",3,0,3,0,0
+HS-056,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",4,1,5,1,1
+HS-057,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",2,0,2,0,0
+HS-058,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",4,1,5,1,1
+HS-059,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",3,0,2,0,-1
+HS-060,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",1,0,4,1,3
+HS-061,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",2,0,3,0,1
+HS-062,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",4,1,5,1,1
+HS-063,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",2,0,4,1,2
+HS-064,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",3,0,4,1,1
+HS-065,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",1,0,3,0,2
+HS-066,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",2,0,4,1,2
+HS-067,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",3,0,5,1,2
+HS-068,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",2,0,3,0,1
+HS-069,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",5,1,5,1,0
+HS-070,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",1,0,3,0,2
+HS-071,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",4,1,4,1,0
+HS-072,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",2,0,3,0,1
+HS-073,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",3,0,2,0,-1
+HS-074,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",4,1,4,1,0
+HS-075,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",1,0,5,1,4
+HS-076,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",3,0,2,0,-1
+HS-077,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",4,1,4,1,0
+HS-078,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",3,0,3,0,0
+HS-079,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",3,0,5,1,2
+HS-080,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",4,1,5,1,1
+HS-081,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",2,0,5,1,3
+HS-082,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",2,0,2,0,0
+HS-083,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",2,0,4,1,2
+HS-084,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",4,1,4,1,0
+HS-085,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",5,1,5,1,0
+HS-086,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",4,1,5,1,1
+HS-087,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",3,0,4,1,1
+HS-088,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",4,1,4,1,0
+HS-089,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",5,1,5,1,0
+HS-090,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",1,0,5,1,4
+HS-091,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",2,0,2,0,0
+HS-092,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",4,1,4,1,0
+HS-093,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",4,1,5,1,1
+HS-094,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",4,1,5,1,1
+HS-095,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",4,1,4,1,0
+HS-096,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",3,0,3,0,0
+HS-097,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",2,0,3,0,1
+HS-098,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",4,1,3,0,-1
+HS-099,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",3,0,4,1,1
+HS-100,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",1,0,5,1,4
+HS-101,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",3,0,4,1,1
+HS-102,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",3,0,3,0,0
+HS-103,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",1,0,4,1,3
+HS-104,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",3,0,4,1,1
+HS-105,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",3,0,2,0,-1
+HS-106,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",4,1,4,1,0
+HS-107,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",3,0,5,1,2
+HS-108,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",4,1,5,1,1
+HS-109,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",2,0,4,1,2
+HS-110,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",4,1,4,1,0
+HS-111,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",2,0,5,1,3
+HS-112,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",2,0,3,0,1
+HS-113,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",3,0,4,1,1
+HS-114,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",4,1,2,0,-2
+HS-115,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",2,0,2,0,0
+HS-116,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",1,0,5,1,4
+HS-117,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",1,0,5,1,4
+HS-118,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",3,0,3,0,0
+HS-119,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",4,1,5,1,1
+HS-120,"Học sinh","Lớp 9A","Duy trì kế hoạch học tập",3,0,4,1,1
+HS-121,"Học sinh","Lớp 6A","Duy trì kế hoạch học tập",4,1,5,1,1
+HS-122,"Học sinh","Lớp 7A","Duy trì kế hoạch học tập",2,0,3,0,1
+HS-123,"Học sinh","Lớp 7B","Duy trì kế hoạch học tập",2,0,4,1,2
+HS-124,"Học sinh","Lớp 8A","Duy trì kế hoạch học tập",2,0,3,0,1
+HS-125,"Học sinh","Lớp 8B","Duy trì kế hoạch học tập",1,0,5,1,4
+PH-001,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-002,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,4,1,1
+PH-003,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",1,0,3,0,2
+PH-004,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,4,1,2
+PH-005,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,5,1,1
+PH-006,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,4,1,1
+PH-007,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",1,0,4,1,3
+PH-008,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,5,1,3
+PH-009,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",5,1,5,1,0
+PH-010,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,5,1,1
+PH-011,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,5,1,1
+PH-012,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,5,1,2
+PH-013,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,5,1,2
+PH-014,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-015,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,4,1,2
+PH-016,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,5,1,1
+PH-017,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,5,1,3
+PH-018,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,5,1,3
+PH-019,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-020,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,4,1,1
+PH-021,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,4,1,2
+PH-022,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",1,0,3,0,2
+PH-023,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-024,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,5,1,3
+PH-025,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",1,0,5,1,4
+PH-026,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,5,1,3
+PH-027,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,3,0,1
+PH-028,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,2,0,0
+PH-029,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,3,0,0
+PH-030,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,4,1,2
+PH-031,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,3,0,-1
+PH-032,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",5,1,5,1,0
+PH-033,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-034,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,5,1,2
+PH-035,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-036,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,5,1,3
+PH-037,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,5,1,3
+PH-038,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,4,1,1
+PH-039,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,3,0,1
+PH-040,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,3,0,0
+PH-041,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-042,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,4,1,2
+PH-043,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,5,1,1
+PH-044,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,3,0,0
+PH-045,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,5,1,3
+PH-046,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,5,1,1
+PH-047,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,3,0,1
+PH-048,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-049,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-050,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-051,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,2,0,-1
+PH-052,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-053,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,3,0,1
+PH-054,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,5,1,1
+PH-055,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,4,1,2
+PH-056,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",1,0,3,0,2
+PH-057,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,4,1,1
+PH-058,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-059,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,4,1,1
+PH-060,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,3,0,-1
+PH-061,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,3,0,0
+PH-062,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,5,1,1
+PH-063,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",1,0,4,1,3
+PH-064,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",1,0,5,1,4
+PH-065,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",1,0,5,1,4
+PH-066,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",5,1,5,1,0
+PH-067,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",5,1,5,1,0
+PH-068,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",5,1,5,1,0
+PH-069,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,4,1,2
+PH-070,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-071,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,2,0,-1
+PH-072,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",5,1,5,1,0
+PH-073,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",5,1,5,1,0
+PH-074,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,4,1,1
+PH-075,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-076,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,2,0,0
+PH-077,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-078,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",5,1,5,1,0
+PH-079,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,3,0,0
+PH-080,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-081,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-082,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,5,1,1
+PH-083,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,4,1,1
+PH-084,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",5,1,3,0,-2
+PH-085,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-086,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",5,1,4,1,-1
+PH-087,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",1,0,3,0,2
+PH-088,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,4,1,2
+PH-089,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-090,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+PH-091,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",3,0,4,1,1
+PH-092,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,5,1,1
+PH-093,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",5,1,4,1,-1
+PH-094,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",5,1,5,1,0
+PH-095,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",2,0,4,1,2
+PH-096,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,5,1,1
+PH-097,"Phụ huynh","PH Khối 6","Nhận thức và khả năng đồng hành, hỗ trợ",5,1,5,1,0
+PH-098,"Phụ huynh","PH Khối 7","Nhận thức và khả năng đồng hành, hỗ trợ",1,0,4,1,3
+PH-099,"Phụ huynh","PH Khối 8","Nhận thức và khả năng đồng hành, hỗ trợ",1,0,2,0,1
+PH-100,"Phụ huynh","PH Khối 9","Nhận thức và khả năng đồng hành, hỗ trợ",4,1,4,1,0
+NT-001,"Nhà trường","GV Chủ nhiệm","Nhận diện và hỗ trợ học sinh",4,1,4,1,0
+NT-002,"Nhà trường","GV Bộ môn","Nhận diện và hỗ trợ học sinh",3,0,1,0,-2
+NT-003,"Nhà trường","Tư vấn học đường","Nhận diện và hỗ trợ học sinh",5,1,5,1,0
+NT-004,"Nhà trường","BGH","Nhận diện và hỗ trợ học sinh",3,0,5,1,2
+NT-005,"Nhà trường","GV Chủ nhiệm","Nhận diện và hỗ trợ học sinh",2,0,1,0,-1
+NT-006,"Nhà trường","GV Bộ môn","Nhận diện và hỗ trợ học sinh",5,1,5,1,0
+NT-007,"Nhà trường","Tư vấn học đường","Nhận diện và hỗ trợ học sinh",5,1,5,1,0
+NT-008,"Nhà trường","BGH","Nhận diện và hỗ trợ học sinh",3,0,4,1,1
+NT-009,"Nhà trường","GV Chủ nhiệm","Nhận diện và hỗ trợ học sinh",2,0,2,0,0
+NT-010,"Nhà trường","GV Bộ môn","Nhận diện và hỗ trợ học sinh",5,1,5,1,0
+NT-011,"Nhà trường","Tư vấn học đường","Nhận diện và hỗ trợ học sinh",3,0,3,0,0
+NT-012,"Nhà trường","BGH","Nhận diện và hỗ trợ học sinh",4,1,5,1,1
+NT-013,"Nhà trường","GV Chủ nhiệm","Nhận diện và hỗ trợ học sinh",3,0,4,1,1
+NT-014,"Nhà trường","GV Bộ môn","Nhận diện và hỗ trợ học sinh",4,1,5,1,1
+NT-015,"Nhà trường","Tư vấn học đường","Nhận diện và hỗ trợ học sinh",4,1,4,1,0
+NT-016,"Nhà trường","BGH","Nhận diện và hỗ trợ học sinh",2,0,2,0,0
+NT-017,"Nhà trường","GV Chủ nhiệm","Nhận diện và hỗ trợ học sinh",4,1,4,1,0
+NT-018,"Nhà trường","GV Bộ môn","Nhận diện và hỗ trợ học sinh",4,1,5,1,1
+NT-019,"Nhà trường","Tư vấn học đường","Nhận diện và hỗ trợ học sinh",2,0,5,1,3
+NT-020,"Nhà trường","BGH","Nhận diện và hỗ trợ học sinh",2,0,4,1,2
+NT-021,"Nhà trường","GV Chủ nhiệm","Nhận diện và hỗ trợ học sinh",2,0,4,1,2
+NT-022,"Nhà trường","GV Bộ môn","Nhận diện và hỗ trợ học sinh",1,0,5,1,4
+NT-023,"Nhà trường","Tư vấn học đường","Nhận diện và hỗ trợ học sinh",3,0,4,1,1
+NT-024,"Nhà trường","BGH","Nhận diện và hỗ trợ học sinh",5,1,5,1,0
+NT-025,"Nhà trường","GV Chủ nhiệm","Nhận diện và hỗ trợ học sinh",2,0,1,0,-1
+NT-026,"Nhà trường","GV Bộ môn","Nhận diện và hỗ trợ học sinh",4,1,4,1,0
+NT-027,"Nhà trường","Tư vấn học đường","Nhận diện và hỗ trợ học sinh",5,1,4,1,-1
+NT-028,"Nhà trường","BGH","Nhận diện và hỗ trợ học sinh",3,0,5,1,2
+NT-029,"Nhà trường","GV Chủ nhiệm","Nhận diện và hỗ trợ học sinh",4,1,5,1,1
+NT-030,"Nhà trường","GV Bộ môn","Nhận diện và hỗ trợ học sinh",5,1,5,1,0
+NT-031,"Nhà trường","Tư vấn học đường","Nhận diện và hỗ trợ học sinh",3,0,4,1,1
+NT-032,"Nhà trường","BGH","Nhận diện và hỗ trợ học sinh",3,0,4,1,1
+NT-033,"Nhà trường","GV Chủ nhiệm","Nhận diện và hỗ trợ học sinh",4,1,4,1,0
+NT-034,"Nhà trường","GV Bộ môn","Nhận diện và hỗ trợ học sinh",3,0,4,1,1
+NT-035,"Nhà trường","Tư vấn học đường","Nhận diện và hỗ trợ học sinh",3,0,4,1,1
+NT-036,"Nhà trường","BGH","Nhận diện và hỗ trợ học sinh",4,1,3,0,-1
+NT-037,"Nhà trường","GV Chủ nhiệm","Nhận diện và hỗ trợ học sinh",5,1,5,1,0
+NT-038,"Nhà trường","GV Bộ môn","Nhận diện và hỗ trợ học sinh",3,0,4,1,1
+NT-039,"Nhà trường","Tư vấn học đường","Nhận diện và hỗ trợ học sinh",5,1,5,1,0
+NT-040,"Nhà trường","BGH","Nhận diện và hỗ trợ học sinh",5,1,5,1,0
+CĐ-001,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",2,0,4,1,2
+CĐ-002,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",1,0,1,0,0
+CĐ-003,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",4,1,5,1,1
+CĐ-004,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",2,0,5,1,3
+CĐ-005,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",3,0,2,0,-1
+CĐ-006,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",4,1,4,1,0
+CĐ-007,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",3,0,5,1,2
+CĐ-008,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",2,0,2,0,0
+CĐ-009,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",3,0,4,1,1
+CĐ-010,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",3,0,4,1,1
+CĐ-011,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",5,1,4,1,-1
+CĐ-012,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",2,0,4,1,2
+CĐ-013,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",3,0,4,1,1
+CĐ-014,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",2,0,4,1,2
+CĐ-015,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",4,1,5,1,1
+CĐ-016,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",4,1,5,1,1
+CĐ-017,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",4,1,4,1,0
+CĐ-018,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",2,0,3,0,1
+CĐ-019,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",4,1,4,1,0
+CĐ-020,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",4,1,5,1,1
+CĐ-021,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",2,0,3,0,1
+CĐ-022,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",5,1,5,1,0
+CĐ-023,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",2,0,4,1,2
+CĐ-024,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",2,0,3,0,1
+CĐ-025,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",3,0,2,0,-1
+CĐ-026,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",4,1,5,1,1
+CĐ-027,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",2,0,4,1,2
+CĐ-028,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",5,1,5,1,0
+CĐ-029,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",2,0,4,1,2
+CĐ-030,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",3,0,2,0,-1
+CĐ-031,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",2,0,4,1,2
+CĐ-032,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",2,0,3,0,1
+CĐ-033,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",4,1,5,1,1
+CĐ-034,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",3,0,4,1,1
+CĐ-035,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",4,1,4,1,0
+CĐ-036,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",4,1,4,1,0
+CĐ-037,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",3,0,5,1,2
+CĐ-038,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",2,0,4,1,2
+CĐ-039,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",3,0,4,1,1
+CĐ-040,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",4,1,4,1,0
+CĐ-041,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",3,0,2,0,-1
+CĐ-042,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",3,0,3,0,0
+CĐ-043,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",4,1,5,1,1
+CĐ-044,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",4,1,4,1,0
+CĐ-045,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",2,0,3,0,1
+CĐ-046,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",4,1,4,1,0
+CĐ-047,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",1,0,3,0,2
+CĐ-048,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",4,1,5,1,1
+CĐ-049,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",5,1,3,0,-2
+CĐ-050,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",4,1,5,1,1
+CĐ-051,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",3,0,4,1,1
+CĐ-052,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",2,0,5,1,3
+CĐ-053,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",4,1,5,1,1
+CĐ-054,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",2,0,2,0,0
+CĐ-055,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",5,1,3,0,-2
+CĐ-056,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",4,1,5,1,1
+CĐ-057,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",3,0,4,1,1
+CĐ-058,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",3,0,4,1,1
+CĐ-059,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",2,0,3,0,1
+CĐ-060,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",4,1,4,1,0
+CĐ-061,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",3,0,4,1,1
+CĐ-062,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",3,0,4,1,1
+CĐ-063,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",1,0,5,1,4
+CĐ-064,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",4,1,5,1,1
+CĐ-065,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",2,0,4,1,2
+CĐ-066,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",4,1,4,1,0
+CĐ-067,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",3,0,3,0,0
+CĐ-068,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",2,0,5,1,3
+CĐ-069,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",4,1,4,1,0
+CĐ-070,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",5,1,5,1,0
+CĐ-071,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",1,0,2,0,1
+CĐ-072,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",4,1,4,1,0
+CĐ-073,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",1,0,2,0,1
+CĐ-074,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",3,0,2,0,-1
+CĐ-075,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",4,1,4,1,0
+CĐ-076,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",2,0,4,1,2
+CĐ-077,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",2,0,4,1,2
+CĐ-078,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",3,0,5,1,2
+CĐ-079,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",4,1,4,1,0
+CĐ-080,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",4,1,4,1,0
+CĐ-081,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",4,1,5,1,1
+CĐ-082,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",4,1,4,1,0
+CĐ-083,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",2,0,3,0,1
+CĐ-084,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",2,0,4,1,2
+CĐ-085,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",1,0,5,1,4
+CĐ-086,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",3,0,3,0,0
+CĐ-087,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",4,1,5,1,1
+CĐ-088,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",4,1,5,1,1
+CĐ-089,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",3,0,2,0,-1
+CĐ-090,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",2,0,3,0,1
+CĐ-091,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",3,0,3,0,0
+CĐ-092,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",1,0,3,0,2
+CĐ-093,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",3,0,2,0,-1
+CĐ-094,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",2,0,1,0,-1
+CĐ-095,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",2,0,3,0,1
+CĐ-096,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",2,0,5,1,3
+CĐ-097,"Cộng đồng","Đoàn viên","Mức độ tham gia và hỗ trợ học sinh",2,0,5,1,3
+CĐ-098,"Cộng đồng","Cựu HS / Mentor","Mức độ tham gia và hỗ trợ học sinh",2,0,4,1,2
+CĐ-099,"Cộng đồng","Thành viên CLB","Mức độ tham gia và hỗ trợ học sinh",3,0,1,0,-2
+CĐ-100,"Cộng đồng","Phụ huynh mở rộng","Mức độ tham gia và hỗ trợ học sinh",5,1,5,1,0
