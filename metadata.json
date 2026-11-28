@@ -1,0 +1,6 @@
+{
+  "name": "Thống Kê Dữ Liệu Khảo Sát",
+  "description": "Bảng phân tích thống kê dữ liệu khảo sát Giáo viên, Học sinh và Phụ huynh với kiểm định tính hợp lệ, phân bố Likert và phân tích chuyên mục.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
