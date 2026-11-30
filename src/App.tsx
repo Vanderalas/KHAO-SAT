@@ -26,7 +26,7 @@ import {
 
 const DEFAULT_CSV_SOURCES = [
   { url: '/assets/aistudio/giao_vien_d463b8bb.csv', name: 'giao_vien_d463b8bb.csv' },
-  { url: '/assets/aistudio/hoc_sinh_4a383d46.csv', name: 'hoc_sinh_4a383d46.csv' },
+  { url: '/assets/aistudio/hoc_sinh_f60c1112.csv', name: 'hoc_sinh_f60c1112.csv' },
   { url: '/assets/aistudio/phu_huynh_f8a1ba14.csv', name: 'phu_huynh_f8a1ba14.csv' },
 ];
 
